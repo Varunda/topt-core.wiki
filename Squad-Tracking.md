@@ -1,0 +1,1 @@
+TOPT will make an attempt to group players who are likely in a squad together by using squad events (such as squad heals, squad resupplies, etc.) to match them. Some reports accept a specific squad to generate stats on, instead of all players
